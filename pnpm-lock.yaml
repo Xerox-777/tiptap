@@ -144,7 +144,7 @@ importers:
         version: 2.15.0(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23)
       '@hocuspocus/transformer':
         specifier: ^2.15.0
-        version: 2.15.2(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)(y-prosemirror@1.3.5(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23))(yjs@13.6.23)
+        version: 2.15.2(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)(y-prosemirror@1.3.5(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23))(yjs@13.6.23)
       '@lexical/react':
         specifier: ^0.11.3
         version: 0.11.3(lexical@0.11.3)(react-dom@19.1.0(react@19.1.0))(react@19.1.0)(yjs@13.6.23)
@@ -397,13 +397,13 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-bold:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-bubble-menu:
     dependencies:
@@ -413,7 +413,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -428,13 +428,13 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-code-block:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -447,7 +447,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/extension-code-block':
         specifier: workspace:^
         version: link:../extension-code-block
@@ -466,7 +466,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -478,7 +478,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -496,7 +496,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/extension-text-style':
         specifier: workspace:^
         version: link:../extension-text-style
@@ -508,7 +508,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-drag-handle:
     dependencies:
@@ -518,7 +518,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/extension-collaboration':
         specifier: workspace:^
         version: link:../extension-collaboration
@@ -603,7 +603,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -624,7 +624,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/extension-text-style':
         specifier: workspace:^
         version: link:../extension-text-style
@@ -639,7 +639,7 @@ importers:
         version: 1.6.13
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -654,25 +654,25 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-heading:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-highlight:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-horizontal-rule:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -681,13 +681,13 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-invisible-characters:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/extension-text-style':
         specifier: workspace:^
         version: link:../extension-text-style
@@ -699,7 +699,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-link:
     dependencies:
@@ -709,7 +709,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -718,7 +718,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -731,7 +731,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -743,7 +743,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -755,7 +755,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -770,19 +770,19 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-strike:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-subscript:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -791,7 +791,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -800,7 +800,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -813,7 +813,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -825,31 +825,31 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-text-align:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-text-style:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-typography:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-underline:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extension-unique-id:
     dependencies:
@@ -859,7 +859,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -871,13 +871,13 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
 
   packages/extensions:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -886,7 +886,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -972,7 +972,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -993,7 +993,7 @@ importers:
     dependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/extension-blockquote':
         specifier: workspace:^
         version: link:../extension-blockquote
@@ -1068,7 +1068,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -1089,7 +1089,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -1109,7 +1109,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -1132,7 +1132,7 @@ importers:
     devDependencies:
       '@tiptap/core':
         specifier: workspace:^
-        version: link:../core
+        version: 2.27.3(@tiptap/pm@packages+pm)
       '@tiptap/pm':
         specifier: workspace:^
         version: link:../pm
@@ -1152,6 +1152,10 @@ packages:
 
   '@babel/code-frame@7.26.2':
     resolution: {integrity: sha512-RJlIHRueQgwWitWgF8OdFYGZX328Ax5BCemNGlqHfplnRT9ESi8JkFlvaVYbS+UubVY6dpv87Fs2u5M29iNFVQ==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/code-frame@7.29.17':
+    resolution: {integrity: sha512-IdlVpcDeoDATtN2cfmnVk0A4XJKhu7SlpGuSaiOFdko09YC1MD07WokWUSEdw5R2o4o8VObX2LzViQW6VXnzkA==}
     engines: {node: '>=6.9.0'}
 
   '@babel/compat-data@7.26.5':
@@ -1235,6 +1239,10 @@ packages:
 
   '@babel/helper-validator-identifier@7.25.9':
     resolution: {integrity: sha512-Ed61U6XJc3CVRfkERJWDz4dJwKe7iLmmJsbOGu9wSloNSFttHV0I8g6UAgb7qnK5ly5bGLPd4oXZlxCdANBOWQ==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/helper-validator-identifier@7.29.17':
+    resolution: {integrity: sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==}
     engines: {node: '>=6.9.0'}
 
   '@babel/helper-validator-option@7.25.9':
@@ -1693,6 +1701,10 @@ packages:
 
   '@babel/runtime@7.26.0':
     resolution: {integrity: sha512-FDSOghenHTiToteC/QRlv2q3DhPZ/oOXTBoirfWNx1Cx3TMVcGWQtMMmQcSvb/JjpNeGzx8Pq/b4fKEJuWm1sw==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/runtime@7.29.17':
+    resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
     engines: {node: '>=6.9.0'}
 
   '@babel/template@7.25.9':
@@ -2821,8 +2833,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@tiptap/core@2.14.0':
-    resolution: {integrity: sha512-MBSMzGYRFlwYCocvx3dU7zpCBSDQ0qWByNtStaEzuBUgzCJ6wn2DP/xG0cMcLmE3Ia0VLM4nwbLOAAvBXOtylA==}
+  '@tiptap/core@2.27.3':
+    resolution: {integrity: sha512-a5LfRbLpfaGI3hbL/LPHUYHI0I+FQHdSHsy8L4YnVIuu3hXcm3QZgkWbpEGf8hCz8krk6zEiu0+iFOjTySU2FA==}
     peerDependencies:
       '@tiptap/pm': ^2.7.0
 
@@ -3092,6 +3104,7 @@ packages:
 
   '@ungap/structured-clone@1.2.1':
     resolution: {integrity: sha512-fEzPV3hSkSMltkw152tJKNARhOupqbH96MZWyRjNaYZOMIzbrTeQDG+MTc6Mr2pgzFQzFxAfmhGDNP5QK++2ZA==}
+    deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
   '@vitejs/plugin-react@1.3.2':
     resolution: {integrity: sha512-aurBNmMo0kz1O4qRoY+FM4epSA39y3ShWGuqfLRA/3z0oEJAdtoSfgA3aO98/PCCHAqMaduLxIxErWrVKIFzXA==}
@@ -4623,6 +4636,7 @@ packages:
   git-raw-commits@4.0.0:
     resolution: {integrity: sha512-ICsMM1Wk8xSGMowkOmPrzo2Fgmfo4bMHLNX6ytHjajRJUqvHOw/TFapQ+QG75c3X/tTDDhOSRPGC52dDbNM8FQ==}
     engines: {node: '>=16'}
+    deprecated: Deprecated and no longer maintained. Use @conventional-changelog/git-client instead.
     hasBin: true
 
   glob-parent@5.1.2:
@@ -4638,11 +4652,12 @@ packages:
 
   glob@10.4.5:
     resolution: {integrity: sha512-7Bv8RF0k6xjo7d4A/PxYLbUCfb6c+Vpd2/mB2yRDlew7Jb5hEXiCD9ibfO7wpk8i4sevK6DFny9h7EYbM3/sHg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@4.0.1:
     resolution: {integrity: sha512-wHTUcDUoZ1H5/0iVqEudYW4/kAlN5cZ3j/bXn0Dpbizl9iaUVeWSHqiOjsgk6OW2bkLclbBjzewBz6weQ1zA2Q==}
@@ -5139,6 +5154,11 @@ packages:
 
   lib0@0.2.104:
     resolution: {integrity: sha512-1tqKRANSPTcjs/yjPoKh52oRM2u5AYdd8jie8sDiN8/5kpWWiQSHUGgtB4VEXLw1chVL3QPSPp8q9RWqzSn2FA==}
+    engines: {node: '>=16'}
+    hasBin: true
+
+  lib0@0.2.120:
+    resolution: {integrity: sha512-/a2eRImR8sZbmMVKe2we1/KukDQkuPyPf8yol6epvCu2PH6hurjcRI3mdGFFAi0uGoRJGyns99JquZgxwW1tQg==}
     engines: {node: '>=16'}
     hasBin: true
 
@@ -6161,6 +6181,7 @@ packages:
   source-map@0.8.0-beta.0:
     resolution: {integrity: sha512-2ymg6oRBpebeZi9UUNsgQ89bhx01TcTkmNTGnNO88imTmbSgy4nfujrgVEFKWpMTEGA11EDkTt7mqObTPdigIA==}
     engines: {node: '>= 8'}
+    deprecated: The work that was done in this beta branch won't be included in future versions
 
   space-separated-tokens@2.0.2:
     resolution: {integrity: sha512-PEGlAwrG8yXGXRjW32fGbg66JAlOAwbObuqVoJpv/mRgoWDQfgH1wDPvtzWyUSNAXBGSk8h755YDbbcEy3SH2Q==}
@@ -6597,10 +6618,12 @@ packages:
 
   uuid@10.0.0:
     resolution: {integrity: sha512-8XkAphELsDnEGrDxUOHB3RGvXz6TeuYSGEZBOjtTtPm2lwhGBjLgOzLHB63IUWfBpNucQjND6d3AOudO+H3RWQ==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   validate-npm-package-name@5.0.1:
@@ -6769,6 +6792,7 @@ packages:
   whatwg-encoding@2.0.0:
     resolution: {integrity: sha512-p41ogyeMUrw3jWclHWTQg1k05DSVXPLcVxRTYsXUk+ZooOCZLcoYgPZ/HL/D/N+uQPOtcp1me1WhBEaX02mhWg==}
     engines: {node: '>=12'}
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-mimetype@3.0.0:
     resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
@@ -6929,6 +6953,12 @@ snapshots:
       js-tokens: 4.0.0
       picocolors: 1.1.1
 
+  '@babel/code-frame@7.29.17':
+    dependencies:
+      '@babel/helper-validator-identifier': 7.29.17
+      js-tokens: 4.0.0
+      picocolors: 1.1.1
+
   '@babel/compat-data@7.26.5': {}
 
   '@babel/core@7.26.0':
@@ -7059,6 +7089,8 @@ snapshots:
   '@babel/helper-string-parser@7.25.9': {}
 
   '@babel/helper-validator-identifier@7.25.9': {}
+
+  '@babel/helper-validator-identifier@7.29.17': {}
 
   '@babel/helper-validator-option@7.25.9': {}
 
@@ -7619,6 +7651,8 @@ snapshots:
   '@babel/runtime@7.26.0':
     dependencies:
       regenerator-runtime: 0.14.1
+
+  '@babel/runtime@7.29.17': {}
 
   '@babel/template@7.25.9':
     dependencies:
@@ -8213,9 +8247,9 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@hocuspocus/transformer@2.15.2(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)(y-prosemirror@1.3.5(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23))(yjs@13.6.23)':
+  '@hocuspocus/transformer@2.15.2(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)(y-prosemirror@1.3.5(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23))(yjs@13.6.23)':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
       '@tiptap/pm': 2.14.0
       '@tiptap/starter-kit': 2.14.0
       y-prosemirror: 1.3.5(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23)
@@ -8702,8 +8736,8 @@ snapshots:
 
   '@testing-library/dom@10.4.0':
     dependencies:
-      '@babel/code-frame': 7.26.2
-      '@babel/runtime': 7.26.0
+      '@babel/code-frame': 7.29.17
+      '@babel/runtime': 7.29.17
       '@types/aria-query': 5.0.4
       aria-query: 5.3.0
       chalk: 4.1.2
@@ -8721,90 +8755,94 @@ snapshots:
       '@types/react': 19.1.6
       '@types/react-dom': 19.1.5(@types/react@19.1.6)
 
-  '@tiptap/core@2.14.0(@tiptap/pm@2.14.0)':
+  '@tiptap/core@2.27.3(@tiptap/pm@2.14.0)':
     dependencies:
       '@tiptap/pm': 2.14.0
 
-  '@tiptap/extension-blockquote@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/core@2.27.3(@tiptap/pm@packages+pm)':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/pm': link:packages/pm
 
-  '@tiptap/extension-bold@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-blockquote@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-bullet-list@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-bold@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-code-block@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
+  '@tiptap/extension-bullet-list@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
+
+  '@tiptap/extension-code-block@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
+    dependencies:
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
       '@tiptap/pm': 2.14.0
 
-  '@tiptap/extension-code@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-code@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-document@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-document@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-dropcursor@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
+  '@tiptap/extension-dropcursor@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
       '@tiptap/pm': 2.14.0
 
-  '@tiptap/extension-gapcursor@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
+  '@tiptap/extension-gapcursor@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
       '@tiptap/pm': 2.14.0
 
-  '@tiptap/extension-hard-break@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-hard-break@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-heading@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-heading@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-history@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
+  '@tiptap/extension-history@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
       '@tiptap/pm': 2.14.0
 
-  '@tiptap/extension-horizontal-rule@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
+  '@tiptap/extension-horizontal-rule@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
       '@tiptap/pm': 2.14.0
 
-  '@tiptap/extension-italic@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-italic@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-list-item@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-list-item@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-ordered-list@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-ordered-list@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-paragraph@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-paragraph@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-strike@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-strike@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-text-style@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-text-style@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
-  '@tiptap/extension-text@2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))':
+  '@tiptap/extension-text@2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
 
   '@tiptap/pm@2.14.0':
     dependencies:
@@ -8829,26 +8867,26 @@ snapshots:
 
   '@tiptap/starter-kit@2.14.0':
     dependencies:
-      '@tiptap/core': 2.14.0(@tiptap/pm@2.14.0)
-      '@tiptap/extension-blockquote': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-bold': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-bullet-list': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-code': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-code-block': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
-      '@tiptap/extension-document': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-dropcursor': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
-      '@tiptap/extension-gapcursor': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
-      '@tiptap/extension-hard-break': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-heading': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-history': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
-      '@tiptap/extension-horizontal-rule': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
-      '@tiptap/extension-italic': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-list-item': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-ordered-list': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-paragraph': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-strike': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-text': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
-      '@tiptap/extension-text-style': 2.14.0(@tiptap/core@2.14.0(@tiptap/pm@2.14.0))
+      '@tiptap/core': 2.27.3(@tiptap/pm@2.14.0)
+      '@tiptap/extension-blockquote': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-bold': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-bullet-list': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-code': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-code-block': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
+      '@tiptap/extension-document': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-dropcursor': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
+      '@tiptap/extension-gapcursor': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
+      '@tiptap/extension-hard-break': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-heading': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-history': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
+      '@tiptap/extension-horizontal-rule': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))(@tiptap/pm@2.14.0)
+      '@tiptap/extension-italic': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-list-item': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-ordered-list': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-paragraph': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-strike': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-text': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
+      '@tiptap/extension-text-style': 2.14.0(@tiptap/core@2.27.3(@tiptap/pm@2.14.0))
       '@tiptap/pm': 2.14.0
 
   '@tiptap/y-tiptap@3.0.0(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23)':
@@ -11345,6 +11383,10 @@ snapshots:
     dependencies:
       isomorphic.js: 0.2.5
 
+  lib0@0.2.120:
+    dependencies:
+      isomorphic.js: 0.2.5
+
   lib0@0.2.99:
     dependencies:
       isomorphic.js: 0.2.5
@@ -13165,7 +13207,7 @@ snapshots:
 
   y-prosemirror@1.3.5(prosemirror-model@1.24.1)(prosemirror-state@1.4.3)(prosemirror-view@1.38.1)(y-protocols@1.0.6(yjs@13.6.23))(yjs@13.6.23):
     dependencies:
-      lib0: 0.2.104
+      lib0: 0.2.120
       prosemirror-model: 1.24.1
       prosemirror-state: 1.4.3
       prosemirror-view: 1.38.1
